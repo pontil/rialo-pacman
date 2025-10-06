@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Retro Pac-Man</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+    <div id="sidebar">
+      <h2>Leaderboard</h2>
+      <ul id="leaderboard"></ul>
+      <button id="clearLeaderboard">Clear Leaderboard</button>
+      <h3>Score: <span id="score">0</span></h3>
+      <h3>Level: <span id="level">1</span></h3>
+      <h3>Lives: <span id="lives">3</span></h3>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+
+  <!-- Popup -->
+  <div id="usernamePopup" class="popup">
+    <div class="popup-content">
+      <h2>Game Over</h2>
+      <p>Your Score: <span id="finalScore">0</span></p>
+      <input id="usernameInput" placeholder="Enter your name"/>
+      <button id="saveScore">Save</button>
+      <button id="closePopup">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
